@@ -1,6 +1,6 @@
 Welcome to the wiki wiki!
 
-Git
-Git Flow
-How to use Lombok
-Work from home
+- [Git](https://github.com/c4rlosc7/wiki/wiki/Git)
+- [Git Flow](https://github.com/c4rlosc7/wiki/wiki/Git-Flow)
+- [How to use Lombok](https://github.com/c4rlosc7/wiki/wiki/How-to-use-Lombok)
+- [Work from home](https://github.com/c4rlosc7/wiki/wiki/Work-from-home)
