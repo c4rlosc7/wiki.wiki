@@ -1,4 +1,4 @@
-# ☕ [Work From Home - English](https://github.com/markdown-it/markdown-it-emoji) 
+# ☕ [Work from Home - English](https://github.com/markdown-it/markdown-it-emoji) 
 
 ![](https://my-bucket-image2.s3.amazonaws.com/ImageGitHub/expectativa-realidad.png)
 
@@ -20,9 +20,9 @@ Working at home will become a new reality increasingly present in all companies.
 
 ### 7. Use external `microphones` and `headphones`.
 
-### 8. If possible, choose places lit with `natural light`.
+### 8. If possible, choose a place with `natural light`.
 
-### 9. Use an `ethernet connection` for video calls from the computer.
+### 9. Use `ethernet connection` for video calls from the computer.
 
 ### 10. Use `apps` to organize `tasks`.
 
