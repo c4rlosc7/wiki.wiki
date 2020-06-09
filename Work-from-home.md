@@ -2,7 +2,7 @@
 
 ![](https://my-bucket-image2.s3.amazonaws.com/ImageGitHub/expectativa-realidad.png)
 
-Working at home will become a new reality increasingly present in all companies. It is a possibility that thanks to digital transformation allows improving the quality of life of people.
+Working at home will become a new reality increasingly present in all companies. It is a possibility that thanks to digital transformation allows improving the people's quality of life.
 
 ##  [Tips](https://github.com/markdown-it/markdown-it-emoji) 😀
 
