@@ -1,8 +1,8 @@
-# ☕ [Work from Home - English](https://github.com/markdown-it/markdown-it-emoji) 
+# ☕ [Work from Home](https://github.com/markdown-it/markdown-it-emoji) 
 
-![](https://my-bucket-image2.s3.amazonaws.com/ImageGitHub/expectativa-realidad.png)
+![](https://my-bucket-image2.s3.amazonaws.com/ImageGitHub/expectations-reality.png)
 
-Working at home will become a new reality increasingly present in all companies. It is a possibility that thanks to digital transformation allows improving the people's quality of life.
+Working from home will become a new reality increasingly present in all companies. It is a possibility that due to digital transformation allows improving the people's quality of life.
 
 ##  [Tips](https://github.com/markdown-it/markdown-it-emoji) 😀
 
@@ -53,7 +53,7 @@ Working at home will become a new reality increasingly present in all companies.
 
 ___
 
-# ☕ [Trabajo en Casa - Español](https://github.com/markdown-it/markdown-it-emoji) 
+# ☕ [Trabajo en Casa](https://github.com/markdown-it/markdown-it-emoji) 
 
 ![](https://my-bucket-image2.s3.amazonaws.com/ImageGitHub/expectativa-realidad.png)
 
