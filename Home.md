@@ -1,4 +1,4 @@
-Welcome to the wiki!
+## Welcome to the wiki! 🆎
 
 - [Git](https://github.com/c4rlosc7/wiki/wiki/Git)
 - [Git Flow](https://github.com/c4rlosc7/wiki/wiki/Git-Flow)
