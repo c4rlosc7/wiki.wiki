@@ -6,7 +6,7 @@ Gitflow Workflow is a Git workflow design that was first published and made popu
 
 ### [Master](https://github.com/markdown-it/markdown-it-emoji)
 
- The master branch stores the official release history, this is a production code.
+ The master branch stores the official release history, this is production code.
 
 ### [Develop](https://github.com/markdown-it/markdown-it-emoji)
 
@@ -99,4 +99,4 @@ $ git flow hotfix start hotfix_branch
 $ git flow hotfix finish hotfix_branch
 ```
 
-[atlassian gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+Source: [atlassian gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
