@@ -100,3 +100,5 @@ $ git flow hotfix finish hotfix_branch
 ```
 
 Source: [atlassian gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+
+> thank you for reading
