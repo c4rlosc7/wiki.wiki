@@ -104,31 +104,6 @@ $ git show v0.1.0 // show tags
 | ------- | ----------- |
 | <code>git rebase -i --interactive HEAD~#commits</code>    | rebase commits |
 | <code>git rebase -i --interactive HEAD~#commits</code>    | rebase commits |
-
-
-# [Git log 🙂](https://github.com/markdown-it/markdown-it-emoji)
-
-| Command | Description |
-| ------- | ----------- |
-| <code>git log</code>    | show logs |
-| <code>git log ['file-name']</code>    | show logs |
-| <code>git log --oneline</code>    | show logs a single line |
-| <code>git log --oneline --decorate</code>    | show logs a single line |
-
-
-# [ Export commits txt 🙂](https://github.com/markdown-it/markdown-it-emoji)
-
-> git log > commits.txt
-
-git blame ['file-name']
-
-git reflog
-
-# [Git rebase 🙂](https://github.com/markdown-it/markdown-it-emoji)
-
-| Command | Description |
-| ------- | ----------- |
-| <code>git rebase -i HEAD~2</code>    | rebase commits |
 | <code>git push --force </code>    | force push |
 
 ```cmd
@@ -165,6 +140,28 @@ s 2438f88 Autor: [Carlos Andres Martinez]
 
 $ git push --force
 ```
+
+
+# [Git log 🙂](https://github.com/markdown-it/markdown-it-emoji)
+
+| Command | Description |
+| ------- | ----------- |
+| <code>git log</code>    | show logs |
+| <code>git log ['file-name']</code>    | show logs |
+| <code>git log --oneline</code>    | show logs a single line |
+| <code>git log --oneline --decorate</code>    | show logs a single line |
+
+
+# [ Export commits txt 🙂](https://github.com/markdown-it/markdown-it-emoji)
+
+> git log > commits.txt
+
+git blame ['file-name']
+
+git reflog
+
+
+
 
 
 
