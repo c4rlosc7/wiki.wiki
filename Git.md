@@ -91,4 +91,87 @@ Delete tag 'v0.1.0' (was 1234234u)
 $ git show v0.1.0 // show tags
 ```
 
+# [Git Cherry pick 🙂](https://github.com/markdown-it/markdown-it-emoji)
+
+| Command | Description |
+| ------- | ----------- |
+| <code>git cherry-pick ['SHA']</code>    | Pick commit |
+
+
+# [Git rebase 🙂](https://github.com/markdown-it/markdown-it-emoji)
+
+| Command | Description |
+| ------- | ----------- |
+| <code>git rebase -i --interactive HEAD~#commits</code>    | rebase commits |
+| <code>git rebase -i --interactive HEAD~#commits</code>    | rebase commits |
+
+
+# [Git log 🙂](https://github.com/markdown-it/markdown-it-emoji)
+
+| Command | Description |
+| ------- | ----------- |
+| <code>git log</code>    | show logs |
+| <code>git log ['file-name']</code>    | show logs |
+| <code>git log --oneline</code>    | show logs a single line |
+| <code>git log --oneline --decorate</code>    | show logs a single line |
+
+
+# [ Export commits txt 🙂](https://github.com/markdown-it/markdown-it-emoji)
+
+> git log > commits.txt
+
+git blame ['file-name']
+
+git reflog
+
+# [Git rebase 🙂](https://github.com/markdown-it/markdown-it-emoji)
+
+| Command | Description |
+| ------- | ----------- |
+| <code>git rebase -i HEAD~2</code>    | rebase commits |
+| <code>git push --force </code>    | force push |
+
+```cmd
+$ git rebase -i HEAD~2
+
+pick 9309bf8 Autor: [Carlos Andres Martinez]
+s 2438f88 Autor: [Carlos Andres Martinez]
+
+# Rebase ea86eb8..2438f88 onto ea86eb8 (2 commands)
+#
+# Commands:
+# p, pick <commit> = use commit
+# r, reword <commit> = use commit, but edit the commit message
+# e, edit <commit> = use commit, but stop for amending
+# s, squash <commit> = use commit, but meld into previous commit
+# f, fixup <commit> = like "squash", but discard this commit's log message
+# x, exec <command> = run command (the rest of the line) using shell
+# b, break = stop here (continue rebase later with 'git rebase --continue')
+# d, drop <commit> = remove commit
+# l, label <label> = label current HEAD with a name
+# t, reset <label> = reset HEAD to a label
+# m, merge [-C <commit> | -c <commit>] <label> [# <oneline>]
+# .       create a merge commit using the original merge commit's
+# .       message (or the oneline, if no original merge commit was
+# .       specified). Use -c <commit> to reword the commit message.
+#
+# These lines can be re-ordered; they are executed from top to bottom.
+#
+# If you remove a line here THAT COMMIT WILL BE LOST.
+#
+# However, if you remove everything, the rebase will be aborted.
+#
+# Note that empty commits are commented out
+
+$ git push --force
+```
+
+
+
+
+<br>
+<br>
+<br>
+
+
 > thank you for reading
