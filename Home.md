@@ -6,3 +6,5 @@
 - [Work from home](https://github.com/c4rlosc7/wiki/wiki/Work-from-home)
 - [Getting started Gradle](https://github.com/c4rlosc7/wiki/wiki/Getting-Started-Gradle)
 - [Caesar cipher](https://github.com/c4rlosc7/wiki/wiki/Caesar-cipher)
+- [Factorial](https://github.com/c4rlosc7/wiki/wiki/Factorial)
+- [Fibonacci](https://github.com/c4rlosc7/wiki/wiki/Caesar-cipher)
