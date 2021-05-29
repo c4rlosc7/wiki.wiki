@@ -8,3 +8,4 @@
 - [Caesar cipher](https://github.com/c4rlosc7/wiki/wiki/Caesar-cipher)
 - [Factorial](https://github.com/c4rlosc7/wiki/wiki/Factorial)
 - [Fibonacci](https://github.com/c4rlosc7/wiki/wiki/Caesar-cipher)
+- [Java for beginners](https://github.com/c4rlosc7/wiki/wiki/Java-for-beginners)
